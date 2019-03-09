@@ -9,3 +9,6 @@ https://www.motiontech.com.au/assets/pdf/Kollmorgen%20Tune-up%20Feed-forward%20i
 
 Micromouse Turn curves
 http://www.cmnt.lv/upload-files/ns_39drt001%20CMNT18-0758_LG-ed-VG.pdf
+
+Calibration/Correction
+https://www.researchgate.net/publication/286774411_Turnings_and_its_calibration_of_micromouse_based_on_ARM9_and_FPGA
